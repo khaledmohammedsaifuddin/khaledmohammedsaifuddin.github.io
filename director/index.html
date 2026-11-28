@@ -628,26 +628,17 @@
       <li><span class="tl-yr">2025–</span><div><strong>Tenure-track Assistant Professor</strong>, Southern Illinois University Carbondale</div></li>
       <li><span class="tl-yr">2024–25</span><div><strong>Postdoctoral Research Associate</strong>, Barabási Lab, Northeastern University</div></li>
       <li><span class="tl-yr">2024</span><div><strong>Ph.D., Computer Science</strong>, Georgia State University<br><span class="tl-sub">Dissertation: Hypergraph Learning: From Algorithms to Applications</span></div></li>
-          </ul>
+        </ul>
   </section>
 
   <section class="dir-sec">
     <h2 class="dir-h">Research interests</h2>
-    <div class="pill-group">
-      <span class="pill p-blue">Graph Machine Learning</span>
-      <span class="pill p-blue">Graph GenAI</span>
-      <span class="pill p-blue">Graph Mining</span>
-      <span class="pill p-blue">Network Science</span>
-    </div>
-    <div class="pill-group">
-      <span class="pill p-maroon">Bioinformatics</span>
-      <span class="pill p-maroon">Network Medicine</span>
-      <span class="pill p-maroon">Health Data Analytics</span>
-    </div>
-    <div class="pill-group">
-      <span class="pill p-teal">Vision–Language Reasoning</span>
-      <span class="pill p-teal">Event Understanding</span>
-      <span class="pill p-teal">Social Network Analysis</span>
+    <div class="ri-pills">
+      <span>Graph Machine Learning</span>
+      <span>Network Science &amp; Network Medicine</span>
+      <span>Bioinformatics</span>
+      <span>Multimodal LLM/VLM Reasoning</span>
+      <span>Agentic AI for Science</span>
     </div>
   </section>
 </div>
@@ -665,10 +656,10 @@
     <h2 class="dir-h">Students advised</h2>
     <div class="stat-row">
       <div class="stat"><b>3</b><span>Ph.D. students</span></div>
-      <div class="stat"><b>3</b><span>M.S. student</span></div>
+      <div class="stat"><b>3</b><span>M.S. students</span></div>
       <div class="stat"><b>4</b><span>Undergraduate researchers</span></div>
     </div>
-    <a href="../team/">Meet the team →</a></p>
+    <p class="adv-note"><a href="../team/">Meet the team →</a></p>
   </section>
 </div>
 
@@ -887,7 +878,7 @@
 .kl-dir .dir-grid .dir-sec { margin-bottom: 0; }
 
 /* ---------- Education & appointments ---------- */
-.kl-dir .tl-list { list-style: none; margin: 0; padding: 0; }
+.kl-dir .tl-list { list-style: none; margin: 0 !important; padding: 0 !important; }
 .kl-dir .tl-list li {
   display: grid;
   grid-template-columns: 70px 1fr;
@@ -901,25 +892,19 @@
 .kl-dir .tl-sub { color: var(--kl-muted); font-size: 13.5px; }
 
 /* ---------- Research interests ---------- */
-.kl-dir .pill-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-.kl-dir .pill-group:last-child { margin-bottom: 0; }
-.kl-dir .pill {
+.kl-dir .ri-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.kl-dir .ri-pills span {
   font-size: 13.5px;
   font-weight: 600;
-  padding: 4px 12px;
+  color: #312246;
+  background: #fff;
+  border: 1px solid #dcd6e8;
   border-radius: 999px;
+  padding: 5px 13px;
 }
-.kl-dir .p-blue { background: var(--kl-blue-soft); color: var(--kl-blue); }
-.kl-dir .p-maroon { background: #fbe9f0; color: var(--kl-accent); }
-.kl-dir .p-teal { background: #e3f4f6; color: var(--kl-teal); }
 
 /* ---------- Teaching ---------- */
-.kl-dir .course-list { list-style: none; margin: 0; padding: 0; }
+.kl-dir .course-list { list-style: none; margin: 0 !important; padding: 0 !important; }
 .kl-dir .course-list li {
   display: flex;
   align-items: baseline;
@@ -952,7 +937,7 @@
 .kl-dir .adv-note { font-size: 14px !important; margin-top: 12px !important; }
 
 /* ---------- Plain lists ---------- */
-.kl-dir .plain-list { list-style: none; margin: 0; padding: 0; }
+.kl-dir .plain-list { list-style: none; margin: 0 !important; padding: 0 !important; }
 .kl-dir .plain-list li {
   position: relative;
   margin: 0 0 8px;
@@ -986,6 +971,9 @@
 .kl-dir .svc-row:first-child { border-top: none; padding-top: 0; }
 .kl-dir .svc-row:last-child { padding-bottom: 0; }
 .kl-dir .svc-role { font-weight: 700; color: var(--kl-ink); }
+
+/* MkDocs er list indent tule deya */
+.md-typeset .kl-dir ul, .md-typeset .kl-dir li { margin-left: 0 !important; }
 
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
