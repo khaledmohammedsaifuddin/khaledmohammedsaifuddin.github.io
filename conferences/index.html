@@ -592,6 +592,14 @@
   <button type="button" class="cf-chip" data-f="sec" style="--c:#c26a00"><i></i>Security &amp; privacy</button>
 </div>
 
+<div class="cf-chips cf-chips2" id="cf-rank" role="group" aria-label="Filter by rank">
+  <span class="cf-lab">Rank</span>
+  <button type="button" class="cf-chip" data-r="A*">A*</button><button type="button" class="cf-chip" data-r="A">A</button><button type="button" class="cf-chip" data-r="B">B</button><button type="button" class="cf-chip" data-r="C">C</button>
+  <span class="cf-sep"></span>
+  <button type="button" class="cf-chip" id="cf-usa">USA only</button>
+</div>
+<div id="cf-next"></div>
+<div id="cf-tl"></div>
 <div id="cf-out"></div>
 
 <!-- ================= CONFERENCE LIST =================
@@ -600,72 +608,73 @@
      data-t = topic: ml | dm | nlp | hl | sec
      data-d = deadline (YYYY-MM-DD). Duita cycle hole koma diye: "2026-08-25,2027-01-26"
      Date jana na thakle data-d="" din. data-n = porer cycle er note (optional).
+     data-a = abstract deadline (optional, koma diye). data-loc = "City, Country" (optional; "USA" thakle USA badge ashe).
      Ei table ta lukano thake; page nijei topic/month view banay. -->
 <table id="cf-data" hidden><tbody>
 <!-- Machine learning &amp; AI -->
-<tr data-t="ml" data-d="2026-05-07"><td><a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a><small>Conference on Neural Information Processing Systems</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-01-22"><td><a href="https://icml.cc/Conferences/2027" target="_blank" rel="noopener">ICML</a><small>International Conference on Machine Learning</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2026-09-25"><td><a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener">ICLR</a><small>International Conference on Learning Representations</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2026-07-28"><td><a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI</a><small>AAAI Conference on Artificial Intelligence</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-01-11"><td><a href="https://2027.ijcai.org/" target="_blank" rel="noopener">IJCAI</a><small>International Joint Conference on Artificial Intelligence</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2026-11-16"><td><a href="https://cvpr.thecvf.com/Conferences/2027" target="_blank" rel="noopener">CVPR</a><small>IEEE/CVF Conference on Computer Vision and Pattern Recognition</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2026-10-06"><td><a href="https://virtual.aistats.org/Conferences/2027" target="_blank" rel="noopener">AISTATS</a><small>International Conference on Artificial Intelligence and Statistics</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-05-05" data-t="ml" data-d="2026-05-07"><td><a href="https://neurips.cc/" target="_blank" rel="noopener">NeurIPS</a><small>Conference on Neural Information Processing Systems</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-14" data-loc="Rio de Janeiro, Brazil" data-t="ml" data-d="2027-01-22"><td><a href="https://icml.cc/Conferences/2027" target="_blank" rel="noopener">ICML</a><small>International Conference on Machine Learning</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-09-18" data-loc="San Francisco, USA" data-t="ml" data-d="2026-09-25"><td><a href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener">ICLR</a><small>International Conference on Learning Representations</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-07-21" data-loc="Montréal, Canada" data-t="ml" data-d="2026-07-28"><td><a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI</a><small>AAAI Conference on Artificial Intelligence</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-04" data-loc="Kyoto, Japan" data-t="ml" data-d="2027-01-11"><td><a href="https://2027.ijcai.org/" target="_blank" rel="noopener">IJCAI</a><small>International Joint Conference on Artificial Intelligence</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-11-10" data-loc="Seattle, USA" data-t="ml" data-d="2026-11-16"><td><a href="https://cvpr.thecvf.com/Conferences/2027" target="_blank" rel="noopener">CVPR</a><small>IEEE/CVF Conference on Computer Vision and Pattern Recognition</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-09-29" data-loc="Montréal, Canada" data-t="ml" data-d="2026-10-06"><td><a href="https://virtual.aistats.org/Conferences/2027" target="_blank" rel="noopener">AISTATS</a><small>International Conference on Artificial Intelligence and Statistics</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
 <tr data-t="ml" data-d="2026-02-25"><td><a href="https://www.auai.org/" target="_blank" rel="noopener">UAI</a><small>Conference on Uncertainty in Artificial Intelligence</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-01-31"><td><a href="https://ijcnn.org/2027" target="_blank" rel="noopener">IJCNN</a><small>International Joint Conference on Neural Networks</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2026-08-07"><td><a href="https://logconference.org/" target="_blank" rel="noopener">LoG</a><small>Learning on Graphs Conference</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-01-25"><td><a href="https://gecco-2027.sigevo.org/" target="_blank" rel="noopener">GECCO</a><small>Genetic and Evolutionary Computation Conference</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2026-11-15,2027-03-05"><td><a href="https://icdar2027.org/" target="_blank" rel="noopener">ICDAR</a><small>International Conference on Document Analysis and Recognition</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-01-31"><td><a href="https://www.icmr2027.org/" target="_blank" rel="noopener">ICMR</a><small>ACM International Conference on Multimedia Retrieval</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-02-28"><td><a href="https://ieeecec.org/2027" target="_blank" rel="noopener">IEEE CEC</a><small>IEEE Congress on Evolutionary Computation</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Cape Town, South Africa" data-t="ml" data-d="2027-01-31"><td><a href="https://ijcnn.org/2027" target="_blank" rel="noopener">IJCNN</a><small>International Joint Conference on Neural Networks</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-08-05" data-t="ml" data-d="2026-08-07"><td><a href="https://logconference.org/" target="_blank" rel="noopener">LoG</a><small>Learning on Graphs Conference</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-18" data-loc="Kraków, Poland" data-t="ml" data-d="2027-01-25"><td><a href="https://gecco-2027.sigevo.org/" target="_blank" rel="noopener">GECCO</a><small>Genetic and Evolutionary Computation Conference</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-02-26" data-loc="Kuala Lumpur, Malaysia" data-t="ml" data-d="2026-11-15,2027-03-05"><td><a href="https://icdar2027.org/" target="_blank" rel="noopener">ICDAR</a><small>International Conference on Document Analysis and Recognition</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Singapore" data-t="ml" data-d="2027-01-31"><td><a href="https://www.icmr2027.org/" target="_blank" rel="noopener">ICMR</a><small>ACM International Conference on Multimedia Retrieval</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Edinburgh, UK" data-t="ml" data-d="2027-02-28"><td><a href="https://ieeecec.org/2027" target="_blank" rel="noopener">IEEE CEC</a><small>IEEE Congress on Evolutionary Computation</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="ml" data-d="2026-03-30"><td><a href="https://e-nns.org/" target="_blank" rel="noopener">ICANN</a><small>International Conference on Artificial Neural Networks</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="ml" data-d="2026-07-21"><td><a href="https://ictai.computer.org/" target="_blank" rel="noopener">ICTAI</a><small>IEEE International Conference on Tools with Artificial Intelligence</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-05-15"><td><a href="https://www.icmla-conference.org/icmla27/" target="_blank" rel="noopener">ICMLA</a><small>International Conference on Machine Learning and Applications</small></td><td><span class="cf-rank r-c">C</span></td><td class="cf-dl"></td></tr>
-<tr data-t="ml" data-d="2027-01-22"><td><a href="https://www.flairs-40.info/" target="_blank" rel="noopener">FLAIRS</a><small>International FLAIRS Conference (Florida AI Research Society)</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Miami, USA" data-t="ml" data-d="2027-05-15"><td><a href="https://www.icmla-conference.org/icmla27/" target="_blank" rel="noopener">ICMLA</a><small>International Conference on Machine Learning and Applications</small></td><td><span class="cf-rank r-c">C</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="St. Pete Beach, USA" data-t="ml" data-d="2027-01-22"><td><a href="https://www.flairs-40.info/" target="_blank" rel="noopener">FLAIRS</a><small>International FLAIRS Conference (Florida AI Research Society)</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
 <!-- Data mining, web &amp; IR -->
-<tr data-t="dm" data-d="2026-07-26" data-n="Feb 2027 · cycle 2, date TBA"><td><a href="https://kdd2027.kdd.org/" target="_blank" rel="noopener">KDD</a><small>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-10-25"><td><a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener">WWW</a><small>The ACM Web Conference</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2027-01-21"><td><a href="https://sigir2027.org/" target="_blank" rel="noopener">SIGIR</a><small>International ACM SIGIR Conference on Research and Development in Information Retrieval</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2027-06-06"><td><a href="https://icdm2027-website.onrender.com/" target="_blank" rel="noopener">ICDM</a><small>IEEE International Conference on Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-08-24,2026-11-17"><td><a href="https://wsdm-conference.org/2027/" target="_blank" rel="noopener">WSDM</a><small>ACM International Conference on Web Search and Data Mining</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-05-23"><td><a href="https://cikm2026.diag.uniroma1.it/" target="_blank" rel="noopener">CIKM</a><small>ACM International Conference on Information and Knowledge Management</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-04-17"><td><a href="https://www.siam.org/conferences-events/siam-conferences/sdm26/" target="_blank" rel="noopener">SDM</a><small>SIAM International Conference on Data Mining</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-03-12"><td><a href="https://ecmlpkdd.org/2027/" target="_blank" rel="noopener">ECML PKDD</a><small>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-12-04"><td><a href="https://www.pakdd2027.org/" target="_blank" rel="noopener">PAKDD</a><small>Pacific-Asia Conference on Knowledge Discovery and Data Mining</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="San Jose, USA" data-t="dm" data-d="2026-07-26" data-n="Feb 2027 · cycle 2, date TBA"><td><a href="https://kdd2027.kdd.org/" target="_blank" rel="noopener">KDD</a><small>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-10-18" data-loc="Dublin, Ireland" data-t="dm" data-d="2026-10-25"><td><a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener">WWW</a><small>The ACM Web Conference</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-14" data-loc="San Jose, USA" data-t="dm" data-d="2027-01-21"><td><a href="https://sigir2027.org/" target="_blank" rel="noopener">SIGIR</a><small>International ACM SIGIR Conference on Research and Development in Information Retrieval</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Brisbane, Australia" data-t="dm" data-d="2027-06-06"><td><a href="https://icdm2027-website.onrender.com/" target="_blank" rel="noopener">ICDM</a><small>IEEE International Conference on Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-08-17" data-loc="Hong Kong" data-t="dm" data-d="2026-08-24,2026-11-17"><td><a href="https://wsdm-conference.org/2027/" target="_blank" rel="noopener">WSDM</a><small>ACM International Conference on Web Search and Data Mining</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-05-16" data-t="dm" data-d="2026-05-23"><td><a href="https://cikm2026.diag.uniroma1.it/" target="_blank" rel="noopener">CIKM</a><small>ACM International Conference on Information and Knowledge Management</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-04-10" data-t="dm" data-d="2026-04-17"><td><a href="https://www.siam.org/conferences-events/siam-conferences/sdm26/" target="_blank" rel="noopener">SDM</a><small>SIAM International Conference on Data Mining</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Eindhoven, Netherlands" data-t="dm" data-d="2026-03-12"><td><a href="https://ecmlpkdd.org/2027/" target="_blank" rel="noopener">ECML PKDD</a><small>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Wellington, New Zealand" data-t="dm" data-d="2026-12-04"><td><a href="https://www.pakdd2027.org/" target="_blank" rel="noopener">PAKDD</a><small>Pacific-Asia Conference on Knowledge Discovery and Data Mining</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="dm" data-d="2026-06-07"><td><a href="https://dsaa.co/" target="_blank" rel="noopener">DSAA</a><small>IEEE International Conference on Data Science and Advanced Analytics</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-05-15,2026-09-15,2027-01-15"><td><a href="https://www.icwsm.org/2027/" target="_blank" rel="noopener">ICWSM</a><small>International AAAI Conference on Web and Social Media</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2027-01-29"><td><a href="https://www.um.org/umap2027/" target="_blank" rel="noopener">UMAP</a><small>ACM Conference on User Modeling, Adaptation and Personalization</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="dm" data-d="2026-12-17"><td><a href="https://2027.eswc-conferences.org/" target="_blank" rel="noopener">ESWC</a><small>Extended Semantic Web Conference</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Edinburgh, UK" data-t="dm" data-d="2026-05-15,2026-09-15,2027-01-15"><td><a href="https://www.icwsm.org/2027/" target="_blank" rel="noopener">ICWSM</a><small>International AAAI Conference on Web and Social Media</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-22" data-loc="Chicago, USA" data-t="dm" data-d="2027-01-29"><td><a href="https://www.um.org/umap2027/" target="_blank" rel="noopener">UMAP</a><small>ACM Conference on User Modeling, Adaptation and Personalization</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-12-10" data-loc="Limassol, Cyprus" data-t="dm" data-d="2026-12-17"><td><a href="https://2027.eswc-conferences.org/" target="_blank" rel="noopener">ESWC</a><small>Extended Semantic Web Conference</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="dm" data-d="2026-08-21"><td><a href="https://bigdataieee.org/" target="_blank" rel="noopener">IEEE BigData</a><small>IEEE International Conference on Big Data</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <!-- Natural language processing (ACL family) -->
-<tr data-t="nlp" data-d="2027-01-04"><td><a href="https://2027.aclweb.org/" target="_blank" rel="noopener">ACL</a><small>Annual Meeting of the Association for Computational Linguistics</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Kyoto, Japan" data-t="nlp" data-d="2027-01-04"><td><a href="https://2027.aclweb.org/" target="_blank" rel="noopener">ACL</a><small>Annual Meeting of the Association for Computational Linguistics</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
 <tr data-t="nlp" data-d="2026-05-25"><td><a href="https://2026.emnlp.org/" target="_blank" rel="noopener">EMNLP</a><small>Conference on Empirical Methods in Natural Language Processing</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="nlp" data-d="2026-10-12"><td><a href="https://2027.naacl.org/" target="_blank" rel="noopener">NAACL</a><small>Annual Conference of the North American Chapter of the ACL</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="nlp" data-d="2026-08-03"><td><a href="https://2027.eacl.org/" target="_blank" rel="noopener">EACL</a><small>Conference of the European Chapter of the ACL</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="San Francisco, USA" data-t="nlp" data-d="2026-10-12"><td><a href="https://2027.naacl.org/" target="_blank" rel="noopener">NAACL</a><small>Annual Conference of the North American Chapter of the ACL</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Athens, Greece" data-t="nlp" data-d="2026-08-03"><td><a href="https://2027.eacl.org/" target="_blank" rel="noopener">EACL</a><small>Conference of the European Chapter of the ACL</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
 <tr data-t="nlp" data-d="2026-02-19"><td><a href="https://conll.org/" target="_blank" rel="noopener">CoNLL</a><small>Conference on Computational Natural Language Learning</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="nlp" data-d="2026-10-12"><td><a href="https://2027.coling-iccl.org/" target="_blank" rel="noopener">COLING</a><small>International Conference on Computational Linguistics</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Macau, China" data-t="nlp" data-d="2026-10-12"><td><a href="https://2027.coling-iccl.org/" target="_blank" rel="noopener">COLING</a><small>International Conference on Computational Linguistics</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <!-- Health &amp; bioinformatics -->
-<tr data-t="hl" data-d="2027-01-14"><td><a href="https://www.iscb.org/ismbeccb2027/" target="_blank" rel="noopener">ISMB</a><small>Intelligent Systems for Molecular Biology</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="hl" data-d="2027-02-25"><td><a href="https://conferences.miccai.org/2027/en/" target="_blank" rel="noopener">MICCAI</a><small>Medical Image Computing and Computer Assisted Intervention</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="hl" data-d="2026-11-04"><td><a href="https://recomb.org/recomb2027/" target="_blank" rel="noopener">RECOMB</a><small>Research in Computational Molecular Biology</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Copenhagen, Denmark" data-t="hl" data-d="2027-01-14"><td><a href="https://www.iscb.org/ismbeccb2027/" target="_blank" rel="noopener">ISMB</a><small>Intelligent Systems for Molecular Biology</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-02-11" data-loc="Auckland, New Zealand" data-t="hl" data-d="2027-02-25"><td><a href="https://conferences.miccai.org/2027/en/" target="_blank" rel="noopener">MICCAI</a><small>Medical Image Computing and Computer Assisted Intervention</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-10-28" data-loc="Toronto, Canada" data-t="hl" data-d="2026-11-04"><td><a href="https://recomb.org/recomb2027/" target="_blank" rel="noopener">RECOMB</a><small>Research in Computational Molecular Biology</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="hl" data-d="2026-07-05"><td><a href="https://ieeebibm.org/BIBM2026/" target="_blank" rel="noopener">BIBM</a><small>IEEE International Conference on Bioinformatics and Biomedicine</small></td><td><span class="cf-rank r-c">C</span></td><td class="cf-dl"></td></tr>
 <tr data-t="hl" data-d=""><td><b>CIBCB</b><small>IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology</small></td><td><span class="cf-rank r-c">C</span></td><td class="cf-dl"></td></tr>
-<tr data-t="hl" data-d="2027-03-26"><td><a href="https://acmbcb.hosting.acm.org/" target="_blank" rel="noopener">ACM BCB</a><small>ACM Conference on Bioinformatics, Computational Biology, and Health Informatics</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-03-19" data-loc="Boston, USA" data-t="hl" data-d="2027-03-26"><td><a href="https://acmbcb.hosting.acm.org/" target="_blank" rel="noopener">ACM BCB</a><small>ACM Conference on Bioinformatics, Computational Biology, and Health Informatics</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
 <tr data-t="hl" data-d="2026-01-31"><td><b>IEEE ICHI</b><small>IEEE International Conference on Healthcare Informatics</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
 <tr data-t="hl" data-d="2026-02-04"><td><a href="https://chil.ahli.cc/" target="_blank" rel="noopener">CHIL</a><small>Conference on Health, Inference, and Learning</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
-<tr data-t="hl" data-d="2027-04-16"><td><a href="https://www.mlforhc.org/" target="_blank" rel="noopener">MLHC</a><small>Machine Learning for Healthcare</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
-<tr data-t="hl" data-d="2027-02-07"><td><a href="https://aime27.aimedicine.info/" target="_blank" rel="noopener">AIME</a><small>Artificial Intelligence in Medicine</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Zurich, Switzerland" data-t="hl" data-d="2027-04-16"><td><a href="https://www.mlforhc.org/" target="_blank" rel="noopener">MLHC</a><small>Machine Learning for Healthcare</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-31" data-loc="Amsterdam, Netherlands" data-t="hl" data-d="2027-02-07"><td><a href="https://aime27.aimedicine.info/" target="_blank" rel="noopener">AIME</a><small>Artificial Intelligence in Medicine</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="hl" data-d="2026-03-06"><td><a href="https://2026.cbms-conference.org/" target="_blank" rel="noopener">IEEE CBMS</a><small>IEEE International Symposium on Computer-Based Medical Systems</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
-<tr data-t="hl" data-d="2027-01-31"><td><a href="https://conferences.computer.org/chase2027/" target="_blank" rel="noopener">CHASE</a><small>IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Chapel Hill, USA" data-t="hl" data-d="2027-01-31"><td><a href="https://conferences.computer.org/chase2027/" target="_blank" rel="noopener">CHASE</a><small>IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
 <!-- Security &amp; privacy -->
-<tr data-t="sec" data-d="2026-06-11,2026-11-17"><td><a href="https://sp2027.ieee-security.org/" target="_blank" rel="noopener">S&amp;P</a><small>IEEE Symposium on Security and Privacy</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="sec" data-d="2026-08-25,2027-01-26"><td><a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener">USENIX Security</a><small>USENIX Security Symposium</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="sec" data-d="2027-01-15,2027-04-19"><td><a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener">CCS</a><small>ACM Conference on Computer and Communications Security</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
-<tr data-t="sec" data-d="2026-05-06,2026-08-19"><td><a href="https://www.ndss-symposium.org/ndss2027/" target="_blank" rel="noopener">NDSS</a><small>Network and Distributed System Security Symposium</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-06-04,2026-11-10" data-loc="Montréal, Canada" data-t="sec" data-d="2026-06-11,2026-11-17"><td><a href="https://sp2027.ieee-security.org/" target="_blank" rel="noopener">S&amp;P</a><small>IEEE Symposium on Security and Privacy</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2026-08-18,2027-01-19" data-loc="Denver, USA" data-t="sec" data-d="2026-08-25,2027-01-26"><td><a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener">USENIX Security</a><small>USENIX Security Symposium</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-a="2027-01-11,2027-04-12" data-loc="Atlanta, USA" data-t="sec" data-d="2027-01-15,2027-04-19"><td><a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener">CCS</a><small>ACM Conference on Computer and Communications Security</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Seoul, South Korea" data-t="sec" data-d="2026-05-06,2026-08-19"><td><a href="https://www.ndss-symposium.org/ndss2027/" target="_blank" rel="noopener">NDSS</a><small>Network and Distributed System Security Symposium</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
 <tr data-t="sec" data-d="2026-04-16"><td><a href="https://raid2026.org" target="_blank" rel="noopener">RAID</a><small>Symposium on Research in Attacks, Intrusions and Defenses</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
 <tr data-t="sec" data-d="2026-05-26"><td><a href="https://www.acsac.org/" target="_blank" rel="noopener">ACSAC</a><small>Annual Computer Security Applications Conference</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="sec" data-d="2026-08-21,2026-12-11"><td><a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener">AsiaCCS</a><small>ACM Asia Conference on Computer and Communications Security</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Macau, China" data-t="sec" data-d="2026-08-21,2026-12-11"><td><a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener">AsiaCCS</a><small>ACM Asia Conference on Computer and Communications Security</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
 <tr data-t="sec" data-d="2026-01-09,2026-04-21"><td><a href="https://sites.google.com/di.uniroma1.it/esorics2026/home" target="_blank" rel="noopener">ESORICS</a><small>European Symposium on Research in Computer Security</small></td><td><span class="cf-rank r-a">A</span></td><td class="cf-dl"></td></tr>
-<tr data-t="sec" data-d="2027-02-04"><td><a href="https://www.usenix.org/conference/sais27/call-for-papers" target="_blank" rel="noopener">SAIS</a><small>USENIX Conference on Secure Agentic-AI Systems</small></td><td><span class="cf-rank r-new">Emerging</span></td><td class="cf-dl"></td></tr>
+<tr data-loc="Santa Clara, USA" data-t="sec" data-d="2027-02-04"><td><a href="https://www.usenix.org/conference/sais27/call-for-papers" target="_blank" rel="noopener">SAIS</a><small>USENIX Conference on Secure Agentic-AI Systems</small></td><td><span class="cf-rank r-new">Emerging</span></td><td class="cf-dl"></td></tr>
 </tbody></table>
 
 </div>
@@ -710,6 +719,39 @@
 .kl-conf .cf-row.cf-past .cf-rank { opacity:.5; }
 @media (max-width: 1000px) { .kl-conf .cf-list { columns:2; } }
 @media (max-width: 640px) { .kl-conf .cf-list { columns:1; padding:2px 14px; } }
+.kl-conf .cf-chips2 { margin-top:8px; align-items:center; }
+.kl-conf .cf-lab { font-size:12.5px; font-weight:700; color:var(--mut); text-transform:uppercase; letter-spacing:.04em; margin-right:2px; }
+.kl-conf .cf-sep { width:1px; height:22px; background:#dde0ea; margin:0 6px; }
+.kl-conf .cf-chips2 .cf-chip { font-weight:600; }
+.kl-conf .cf-next { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:20px 0 4px; }
+.kl-conf .cf-nc { --c:#312246; display:block; border-radius:14px; padding:14px 16px; color:#fff !important; text-decoration:none !important; background:linear-gradient(135deg, var(--c), color-mix(in srgb, var(--c) 72%, #fff)); }
+.kl-conf .cf-nc:hover { filter:brightness(1.07); }
+.kl-conf .cf-nc .t { display:flex; justify-content:space-between; align-items:center; font-weight:800; font-size:17px; }
+.kl-conf .cf-nc .t span { font-size:11px; background:rgba(255,255,255,.22); border-radius:999px; padding:2px 8px; }
+.kl-conf .cf-nc .d { font-size:34px; font-weight:800; line-height:1; margin-top:8px; }
+.kl-conf .cf-nc .d small { font-size:14px; font-weight:500; opacity:.85; }
+.kl-conf .cf-nc .s { font-size:12.5px; opacity:.9; margin-top:6px; }
+.kl-conf .cf-tl { border:1px solid var(--line); border-radius:14px; padding:12px 20px 10px; margin:12px 0 4px; }
+.kl-conf .cf-tl .h { font-size:13px; font-weight:700; color:#312246; margin-bottom:4px; }
+.kl-conf .cf-tl .bar { position:relative; height:64px; border-bottom:2px solid #dfe3ef; }
+.kl-conf .cf-tl .dot { position:absolute; width:11px; height:11px; margin-left:-5px; border-radius:50%; border:2px solid #fff; box-sizing:content-box; cursor:default; }
+.kl-conf .cf-tl .m { position:relative; height:18px; font-size:11.5px; color:var(--mut); }
+.kl-conf .cf-tl .m span { position:absolute; top:4px; transform:translateX(-50%); }
+.kl-conf .cf-tl .tick { position:absolute; bottom:-2px; width:1px; height:6px; background:#c9cedd; }
+.kl-conf .cf-loc { display:block; font-size:11.5px; font-weight:400; color:#8a90a2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.kl-conf .cf-nm { flex-wrap:nowrap; }
+.kl-conf .cf-nmw a, .kl-conf .cf-nmw b { white-space:normal !important; overflow:visible !important; }
+.kl-conf .cf-nm .cf-nmw { min-width:0; overflow:hidden; }
+.kl-conf .cf-usa { font-size:9.5px; font-weight:800; color:#0b7285; border:1px solid #9fd3dc; border-radius:4px; padding:0 4px; margin-left:5px; vertical-align:1px; white-space:nowrap; display:inline-block; line-height:1.4; }
+.kl-conf .cf-ab { color:#c26a00 !important; font-weight:600 !important; }
+.kl-conf .cf-cal { font-size:12px; margin-left:5px; opacity:.45; text-decoration:none !important; }
+.kl-conf .cf-cal:hover { opacity:1; }
+.kl-conf .cf-row { grid-template-columns:1fr auto 132px; }
+.kl-conf .cf-more { margin:8px 0 0; font:inherit; font-size:13.5px; color:#3f51b5; font-weight:600; background:#fff; border:1px dashed #c5cdea; border-radius:10px; padding:7px 14px; cursor:pointer; }
+.kl-conf .cf-more:hover { border-color:#3f51b5; }
+.kl-conf .cf-empty { color:var(--mut); font-size:14px; margin:20px 0; }
+@media (max-width: 900px) { .kl-conf .cf-next { grid-template-columns:1fr 1fr; } }
+@media (max-width: 640px) { .kl-conf .cf-tl { display:none; } .kl-conf .cf-nc .d { font-size:28px; } }
 </style>
 
 <script>
@@ -720,49 +762,109 @@
   var S = { ml:'ML & AI', dm:'Data mining', nlp:'NLP', hl:'Health & bio', sec:'Security' };
   var M = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var today = new Date(); today.setHours(0,0,0,0);
-  function fmt(d) { return M[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear(); }
+  function D(s) { return new Date(s + 'T00:00:00'); }
+  function fmt(d, y) { return M[d.getMonth()] + ' ' + d.getDate() + (y === false ? '' : ', ' + d.getFullYear()); }
+  function ymd(d) { return d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2); }
+  function list(tr, a) { return (tr.getAttribute(a) || '').split(',').filter(Boolean).map(D); }
+
   var rows = [].slice.call(data.querySelectorAll('tr')).map(function (tr) {
-    var cell = tr.querySelector('.cf-dl'), note = tr.getAttribute('data-n'), r = { tr: tr, t: tr.getAttribute('data-t') };
-    var ds = (tr.getAttribute('data-d') || '').split(',').filter(Boolean).map(function (s) { return new Date(s + 'T00:00:00'); });
-    var next = ds.filter(function (d) { return d >= today; }).sort(function (a, b) { return a - b; })[0];
-    if (next) {
-      var days = Math.round((next - today) / 864e5);
-      cell.innerHTML = '<span' + (days <= 30 ? ' class="cf-soon"' : '') + '>' + fmt(next) + '</span><small>' + (days === 0 ? 'today' : 'in ' + days + ' day' + (days === 1 ? '' : 's')) + '</small>';
-      r.k = next.getTime(); r.next = next;
-    } else if (note) { cell.innerHTML = note.split(' · ')[0] + '<small>' + (note.split(' · ')[1] || '') + '</small>'; r.k = 7e15; }
-    else if (ds.length) {
-      var last = ds.sort(function (a, b) { return b - a; })[0];
-      cell.innerHTML = 'Next: TBA<small>last '  + fmt(last) + '</small>';
-      tr.classList.add('cf-past'); r.k = 9e15 + (9e12 - last.getTime());
-    } else { cell.innerHTML = 'TBA'; r.k = 8e15; }
+    var td = tr.querySelectorAll('td'), link = td[0].firstChild;
+    var r = { t: tr.getAttribute('data-t'), note: tr.getAttribute('data-n'), loc: tr.getAttribute('data-loc') || '',
+              name: link.textContent, href: link.getAttribute ? link.getAttribute('href') : null,
+              full: td[0].querySelector('small').textContent, rankHTML: td[1].innerHTML, rank: td[1].textContent.trim() };
+    r.usa = /USA|United States/.test(r.loc);
+    var ds = list(tr, 'data-d');
+    r.next = ds.filter(function (d) { return d >= today; }).sort(function (a, b) { return a - b; })[0];
+    if (r.next) {
+      r.days = Math.round((r.next - today) / 864e5);
+      r.abs = list(tr, 'data-a').filter(function (a) { return a <= r.next && r.next - a <= 30 * 864e5; }).pop();
+      r.k = r.next.getTime();
+      r.open = true;
+    } else if (r.note) { r.k = 7e15; r.open = true; }
+    else if (ds.length) { r.last = ds.sort(function (a, b) { return b - a; })[0]; r.k = 9e15 + (9e12 - r.last.getTime()); r.past = true; }
+    else { r.k = 8e15; }
     return r;
   }).sort(function (a, b) { return a.k - b.k; });
 
-  var view = 'topic', filt = 'all';
-  function table(list, tag) {
-    var h = '<div class="cf-list">';
-    list.forEach(function (r) {
-      var td = r.tr.querySelectorAll('td'), nm = td[0].firstChild.cloneNode(true);
-      nm.setAttribute('title', td[0].querySelector('small').textContent);
-      h += '<div class="cf-row' + (r.tr.classList.contains('cf-past') ? ' cf-past' : '') + '">' +
-        '<span class="cf-nm">' + (tag ? '<i style="background:' + T[r.t][1] + '" title="' + S[r.t] + '"></i>' : '') + nm.outerHTML + '</span>' +
-        td[1].innerHTML + '<span class="cf-when">' + td[2].innerHTML + '</span></div>';
-    });
-    return h + '</div>';
+  function nameHTML(r) {
+    return (r.href ? '<a href="' + r.href + '" target="_blank" rel="noopener" title="' + r.full + '">' + r.name + '</a>' : '<b title="' + r.full + '">' + r.name + '</b>');
   }
-  function sec(title, color, list, sub, tag) {
-    return '<div class="cf-sec"' + (color ? ' style="--c:' + color + '"' : '') + '>' + title + ' <span>' + list.length + '</span></div>' + (sub ? '<p class="cf-sub">' + sub + '</p>' : '') + table(list, tag);
+  function whenHTML(r) {
+    if (r.next) {
+      var cal = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(r.name + ' paper deadline') +
+        '&dates=' + ymd(r.next) + '/' + ymd(new Date(r.next.getTime() + 864e5)) + '&details=' + encodeURIComponent((r.href || '') + (r.abs ? '\nAbstract: ' + fmt(r.abs) : ''));
+      return '<span' + (r.days <= 30 ? ' class="cf-soon"' : '') + '>' + fmt(r.next) + '</span><a class="cf-cal" href="' + cal + '" target="_blank" rel="noopener" title="Add to Google Calendar">📅</a>' +
+        '<small>' + (r.days === 0 ? 'today' : 'in ' + r.days + ' day' + (r.days === 1 ? '' : 's')) + '</small>' +
+        (r.abs ? '<small class="cf-ab">abstract ' + fmt(r.abs, false) + '</small>' : '');
+    }
+    if (r.note) { var p = r.note.split(' · '); return p[0] + '<small>' + (p[1] || '') + '</small>'; }
+    if (r.last) return 'Next: TBA<small>last ' + fmt(r.last) + '</small>';
+    return 'TBA';
+  }
+  function rowHTML(r, tag) {
+    return '<div class="cf-row' + (r.past ? ' cf-past' : '') + '"><span class="cf-nm">' +
+      (tag ? '<i style="background:' + T[r.t][1] + '" title="' + S[r.t] + '"></i>' : '') +
+      '<span class="cf-nmw">' + nameHTML(r) + (r.usa ? '<span class="cf-usa">USA</span>' : '') +
+      (r.loc ? '<span class="cf-loc">' + r.loc + '</span>' : '') + '</span></span>' +
+      r.rankHTML + '<span class="cf-when">' + whenHTML(r) + '</span></div>';
+  }
+  var uid = 0;
+  function block(title, color, lst, sub, tag) {
+    var main = lst.filter(function (r) { return r.open; }), rest = lst.filter(function (r) { return !r.open; });
+    if (!main.length) { main = rest; rest = []; }
+    var id = 'cf-m' + (uid++);
+    var h = '<div class="cf-sec"' + (color ? ' style="--c:' + color + '"' : '') + '>' + title + ' <span>' + lst.length + '</span></div>' + (sub ? '<p class="cf-sub">' + sub + '</p>' : '');
+    h += '<div class="cf-list">' + main.map(function (r) { return rowHTML(r, tag); }).join('') + '</div>';
+    if (rest.length) h += '<div class="cf-list" id="' + id + '" hidden style="margin-top:8px">' + rest.map(function (r) { return rowHTML(r, tag); }).join('') + '</div>' +
+      '<button type="button" class="cf-more" data-for="' + id + '" data-n="' + rest.length + '">+ ' + rest.length + ' more · date not announced yet ▾</button>';
+    return h;
+  }
+
+  var view = 'topic', filt = 'all', rank = '', usa = false;
+  function current() {
+    return rows.filter(function (r) {
+      return (filt === 'all' || r.t === filt) && (!rank || r.rank === rank) && (!usa || r.usa);
+    });
+  }
+  function renderNext(lst) {
+    var up = lst.filter(function (r) { return r.next; }).slice(0, 4);
+    document.getElementById('cf-next').innerHTML = up.length ? '<div class="cf-next">' + up.map(function (r) {
+      return '<a class="cf-nc" style="--c:' + T[r.t][1] + '"' + (r.href ? ' href="' + r.href + '" target="_blank" rel="noopener"' : '') + '>' +
+        '<div class="t">' + r.name + (r.rank && r.rank !== '—' ? '<span>' + r.rank + '</span>' : '') + '</div>' +
+        '<div class="d">' + (r.days === 0 ? 'Today' : r.days + ' <small>day' + (r.days === 1 ? '' : 's') + '</small>') + '</div>' +
+        '<div class="s">' + fmt(r.next, false) + (r.abs ? ' · abstract ' + fmt(r.abs, false) : '') + (r.loc ? ' · ' + r.loc.split(',')[0] : '') + '</div></a>';
+    }).join('') + '</div>' : '';
+  }
+  function renderTL(lst) {
+    var end = new Date(today); end.setFullYear(end.getFullYear() + 1);
+    var span = end - today, up = lst.filter(function (r) { return r.next && r.next < end; });
+    if (!up.length) { document.getElementById('cf-tl').innerHTML = ''; return; }
+    var used = {}, dots = up.map(function (r) {
+      var x = (r.next - today) / span * 100, b = Math.round(x / 1.6), lvl = used[b] || 0; used[b] = lvl + 1;
+      return '<span class="dot" style="left:' + x.toFixed(2) + '%;bottom:' + (-7 + lvl * 13) + 'px;background:' + T[r.t][1] + '" title="' + r.name + ' · ' + fmt(r.next) + '"></span>';
+    }).join('');
+    var ms = '', ticks = '';
+    for (var i = 0; i <= 12; i++) {
+      var d = new Date(today.getFullYear(), today.getMonth() + i, 1); if (d < today || d > end) continue;
+      var x = ((d - today) / span * 100).toFixed(2);
+      ms += '<span style="left:' + x + '%">' + M[d.getMonth()] + (d.getMonth() === 0 ? ' ' + d.getFullYear() : '') + '</span>';
+      ticks += '<span class="tick" style="left:' + x + '%"></span>';
+    }
+    document.getElementById('cf-tl').innerHTML = '<div class="cf-tl"><div class="h">Next 12 months</div><div class="bar">' + ticks + dots + '</div><div class="m">' + ms + '</div></div>';
   }
   function render() {
-    var list = rows.filter(function (r) { return filt === 'all' || r.t === filt; }), h = '';
+    var lst = current(), h = '';
+    uid = 0;
+    renderNext(lst); renderTL(lst);
+    if (!lst.length) { out.innerHTML = '<p class="cf-empty">No conferences match these filters.</p>'; return; }
     if (view === 'topic') {
       Object.keys(T).forEach(function (k) {
-        var l = list.filter(function (r) { return r.t === k; });
-        if (l.length) h += sec(T[k][0], T[k][1], l, k === 'nlp' ? 'ACL-family conferences take submissions through ACL Rolling Review (ARR). The date shown is the ARR submission deadline.' : '');
+        var l = lst.filter(function (r) { return r.t === k; });
+        if (l.length) h += block(T[k][0], T[k][1], l, k === 'nlp' ? 'ACL-family conferences take submissions through ACL Rolling Review (ARR). The date shown is the ARR submission deadline.' : '');
       });
     } else {
       var b = {}, order = [], later = [];
-      list.forEach(function (r) {
+      lst.forEach(function (r) {
         if (!r.next) { later.push(r); return; }
         var m = Math.floor(r.next.getMonth() / 2) * 2, key = r.next.getFullYear() * 12 + m;
         if (!b[key]) { b[key] = []; order.push(key); }
@@ -770,12 +872,26 @@
       });
       order.sort(function (a, c) { return a - c; }).forEach(function (key) {
         var y = Math.floor(key / 12), m = key % 12;
-        h += sec(M[m] + '–' + M[m + 1] + ' ' + y, '', b[key], '', true);
+        h += block(M[m] + '–' + M[m + 1] + ' ' + y, '', b[key], '', true);
       });
-      if (later.length) h += sec('Date not announced yet', '', later, 'Last deadline has passed; the next call for papers is not out yet.', true);
+      if (later.length) {
+        later.forEach(function (r) { r._o = r.open; r.open = false; });
+        var keep = later.filter(function (r) { return r._o; });
+        h += '<div class="cf-sec">Later / date not announced <span>' + later.length + '</span></div>';
+        if (keep.length) h += '<div class="cf-list">' + keep.map(function (r) { return rowHTML(r, true); }).join('') + '</div>';
+        var rest = later.filter(function (r) { return !r._o; });
+        if (rest.length) h += '<div class="cf-list" id="cf-mlater" hidden style="margin-top:8px">' + rest.map(function (r) { return rowHTML(r, true); }).join('') + '</div><button type="button" class="cf-more" data-for="cf-mlater" data-n="' + rest.length + '">+ ' + rest.length + ' more · date not announced yet ▾</button>';
+        later.forEach(function (r) { r.open = r._o; });
+      }
     }
     out.innerHTML = h;
   }
+  out.addEventListener('click', function (e) {
+    var b = e.target.closest('.cf-more'); if (!b) return;
+    var box = document.getElementById(b.getAttribute('data-for')), show = box.hidden;
+    box.hidden = !show;
+    b.textContent = show ? 'Show less ▴' : '+ ' + b.getAttribute('data-n') + ' more · date not announced yet ▾';
+  });
   function pick(box, sel, attr, cb) {
     box.addEventListener('click', function (e) {
       var b = e.target.closest(sel); if (!b) return;
@@ -785,6 +901,15 @@
   }
   pick(document.getElementById('cf-view'), 'button', 'data-v', function (v) { view = v; });
   pick(document.getElementById('cf-chips'), '.cf-chip', 'data-f', function (f) { filt = f; });
+  document.getElementById('cf-rank').addEventListener('click', function (e) {
+    var b = e.target.closest('.cf-chip'); if (!b) return;
+    if (b.id === 'cf-usa') { usa = !usa; b.classList.toggle('on', usa); b.setAttribute('aria-pressed', usa); }
+    else {
+      var r = b.getAttribute('data-r'); rank = rank === r ? '' : r;
+      this.querySelectorAll('[data-r]').forEach(function (x) { var on = x.getAttribute('data-r') === rank; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    }
+    render();
+  });
   render();
 })();
 </script>
