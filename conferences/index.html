@@ -599,6 +599,7 @@
 <div id="cf-out"></div>
 
 <!-- ================= CONFERENCE LIST =================
+     Full name (small) card e dekhay na, mouse rakhle tooltip e ashe.
      Notun conference: ekta <tr> copy kore bosan.
      data-t = topic: ml | dm | nlp | hl | sec
      data-d = deadline (YYYY-MM-DD). Duita cycle hole koma diye: "2026-08-25,2027-01-26"
@@ -617,7 +618,7 @@
 <tr data-t="ml" data-d="2027-01-31"><td><a href="https://ijcnn.org/2027" target="_blank" rel="noopener">IJCNN</a><small>International Joint Conference on Neural Networks</small></td><td><span class="cf-rank r-b">B</span></td><td class="cf-dl"></td></tr>
 <tr data-t="ml" data-d="2026-08-07"><td><a href="https://logconference.org/" target="_blank" rel="noopener">LoG</a><small>Learning on Graphs Conference</small></td><td><span class="cf-rank r-none">—</span></td><td class="cf-dl"></td></tr>
 <!-- Data mining, web &amp; IR -->
-<tr data-t="dm" data-d="2026-07-26" data-n="Cycle 2 · Feb 2027, exact date TBA"><td><a href="https://kdd2027.kdd.org/" target="_blank" rel="noopener">KDD</a><small>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
+<tr data-t="dm" data-d="2026-07-26" data-n="Feb 2027 · cycle 2, date TBA"><td><a href="https://kdd2027.kdd.org/" target="_blank" rel="noopener">KDD</a><small>ACM SIGKDD Conference on Knowledge Discovery and Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
 <tr data-t="dm" data-d="2026-10-25"><td><a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener">WWW</a><small>The ACM Web Conference</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
 <tr data-t="dm" data-d="2027-01-21"><td><a href="https://sigir2027.org/" target="_blank" rel="noopener">SIGIR</a><small>International ACM SIGIR Conference on Research and Development in Information Retrieval</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
 <tr data-t="dm" data-d="2027-06-06"><td><a href="https://icdm2027-website.onrender.com/" target="_blank" rel="noopener">ICDM</a><small>IEEE International Conference on Data Mining</small></td><td><span class="cf-rank r-astar">A*</span></td><td class="cf-dl"></td></tr>
@@ -661,45 +662,9 @@
 <style>
 .kl-conf #cf-data, .md-typeset .kl-conf table#cf-data { display:none !important; }
 .kl-conf { --b:#3f51b5; --line:#e3e7f3; --ink:#1f2433; --mut:#5b6275; font-size:15px; color:var(--ink); }
-.kl-conf .cf-head { margin: 4px 0 12px; }
-.kl-conf .cf-title { font-size: 30px; font-weight: 700; color: #312246; line-height: 1.2; }
-.kl-conf .cf-note { font-size: 14px; color: var(--mut); margin-top: 4px; }
-.kl-conf .cf-jump { display:flex; flex-wrap:wrap; gap:8px; margin: 0 0 8px; }
-.kl-conf .cf-jump a { font-size:13.5px; font-weight:600; color:#312246 !important; border:1px solid #dcd6e8; border-radius:999px; padding:5px 13px; text-decoration:none; }
-.kl-conf .cf-jump a:hover { border-color:#3f51b5; color:#3f51b5 !important; }
-.md-typeset .kl-conf h2.cf-sec-old { font-size: 20px; font-weight: 700; color: #8a0a42; margin: 30px 0 10px; scroll-margin-top: 80px; }
-.md-typeset .kl-conf p.cf-sub-old { font-size: 13.5px; color: var(--mut); margin: -4px 0 10px; }
-.kl-conf .cf-wrap { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #fff; }
-.md-typeset .kl-conf table.cf-table { display: table; width: 100%; border-collapse: collapse; margin: 0 !important; font-size: 15px; border: none !important; box-shadow: none; }
-.md-typeset .kl-conf .cf-table th { background: #f6f7fc; color: #312246; font-weight: 700; font-size: 13px; text-align: left; padding: 10px 18px; border-bottom: 1px solid var(--line) !important; }
-.md-typeset .kl-conf .cf-table th:nth-child(2) { width: 90px; }
-.md-typeset .kl-conf .cf-table th:nth-child(3) { width: 210px; }
-.md-typeset .kl-conf .cf-table td { padding: 11px 18px; border-top: 1px solid #eef1f8 !important; vertical-align: middle; }
-.md-typeset .kl-conf .cf-table tr:hover td { background: #fafbff; }
-.kl-conf .cf-table td a, .kl-conf .cf-table td b { color: var(--ink) !important; font-weight: 700; text-decoration: none; }
-.kl-conf .cf-table td a:hover { color: var(--b) !important; text-decoration: underline; }
-.kl-conf .cf-table td small { display:block; font-size: 13px; color: var(--mut); margin-top: 1px; }
-.kl-conf .cf-rank { display: inline-block; min-width: 34px; text-align: center; font-size: 12px; font-weight: 700; padding: 2px 9px; border-radius: 999px; }
-.kl-conf .r-astar { background: #312246; color: #fff; }
-.kl-conf .r-a { background: #eef0fb; color: #3f51b5; }
-.kl-conf .r-b { background: #e3f4f6; color: #0b7285; }
-.kl-conf .r-c { background: #f3f4f7; color: #5b6275; }
-.kl-conf .r-new { background: #f8e6ee; color: #8a0a42; }
-.kl-conf .r-none { background: transparent; color: #9aa0b2; }
-.kl-conf .cf-dl { font-weight: 600; }
-.kl-conf .cf-dl small { display: block; font-weight: 400; font-size: 12.5px; color: var(--mut); }
-.kl-conf .cf-soon { color: #8a0a42; }
-.kl-conf tr.cf-past td, .kl-conf tr.cf-past td small { color: #9aa0b2; }
-.kl-conf tr.cf-past td a { color: #9aa0b2 !important; font-weight: 600; }
-.kl-conf tr.cf-past .cf-rank { opacity: .55; }
-@media (max-width: 700px) {
-  .md-typeset .kl-conf .cf-table th, .md-typeset .kl-conf .cf-table td { padding: 9px 10px; }
-  .md-typeset .kl-conf .cf-table th:nth-child(2) { width: 1%; }
-  .md-typeset .kl-conf .cf-table th:nth-child(3) { width: 34%; }
-  .kl-conf .cf-table td small { display: none; }
-  .kl-conf .cf-dl small { display: block !important; }
-}
-.kl-conf .cf-head { display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+.kl-conf .cf-head { display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:4px 0 12px; }
+.kl-conf .cf-title { font-size:30px; font-weight:700; color:#312246; line-height:1.2; }
+.kl-conf .cf-note { font-size:14px; color:var(--mut); margin-top:4px; }
 .kl-conf .cf-view { display:inline-flex; background:#f1f2f8; border-radius:999px; padding:3px; }
 .kl-conf .cf-view button { border:0; background:transparent; font:inherit; font-size:13.5px; font-weight:600; color:#5b6275; padding:6px 16px; border-radius:999px; cursor:pointer; }
 .kl-conf .cf-view button.on { background:#fff; color:#312246; box-shadow:0 1px 3px rgba(20,20,60,.15); }
@@ -710,12 +675,30 @@
 .kl-conf .cf-chip.on { background:#312246; border-color:#312246; color:#fff; }
 .kl-conf .cf-chip.on i { box-shadow:0 0 0 2px #fff; }
 .kl-conf .cf-chip:focus-visible, .kl-conf .cf-view button:focus-visible { outline:3px solid #a5c8ff; outline-offset:2px; }
-.kl-conf .cf-sec { display:flex; align-items:center; gap:9px; font-size:20px; font-weight:700; color:#312246; margin:28px 0 10px; }
+.kl-conf .cf-sec { display:flex; align-items:center; gap:9px; font-size:19px; font-weight:700; color:#312246; margin:26px 0 10px; }
 .kl-conf .cf-sec i { width:11px; height:11px; border-radius:50%; background:var(--c); }
 .kl-conf .cf-sec span { font-size:13px; font-weight:500; color:var(--mut); }
 .kl-conf .cf-sub { font-size:13.5px; color:var(--mut); margin:-4px 0 10px; }
-.kl-conf .cf-tag { display:inline-flex; align-items:center; gap:5px; font-size:11.5px; font-weight:600; color:var(--mut); margin-left:8px; vertical-align:2px; }
-.kl-conf .cf-tag i { width:7px; height:7px; border-radius:50%; background:var(--c); }
+.kl-conf .cf-rank { display:inline-block; text-align:center; font-weight:700; border-radius:999px; font-size:11px; min-width:28px; padding:1px 7px; }
+.kl-conf .r-astar { background:#312246; color:#fff; }
+.kl-conf .r-a { background:#eef0fb; color:#3f51b5; }
+.kl-conf .r-b { background:#e3f4f6; color:#0b7285; }
+.kl-conf .r-c { background:#f3f4f7; color:#5b6275; }
+.kl-conf .r-new { background:#f8e6ee; color:#8a0a42; }
+.kl-conf .r-none { background:transparent; color:#9aa0b2; }
+.kl-conf .cf-soon { color:#8a0a42; }
+.kl-conf .cf-list { background:#fff; border:1px solid var(--line); border-radius:14px; padding:4px 20px; columns:3; column-gap:36px; column-rule:1px solid #eef1f8; }
+.kl-conf .cf-row { display:grid; grid-template-columns:1fr auto 112px; align-items:center; gap:10px; padding:9px 0; border-bottom:1px solid #f0f2f8; break-inside:avoid; }
+.kl-conf .cf-nm { display:flex; align-items:center; gap:7px; min-width:0; }
+.kl-conf .cf-nm i { flex:none; width:7px; height:7px; border-radius:50%; }
+.kl-conf .cf-nm a, .kl-conf .cf-nm b { font-weight:700; color:var(--ink) !important; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.kl-conf .cf-nm a:hover { color:var(--b) !important; text-decoration:underline; }
+.kl-conf .cf-when { font-size:13.5px; font-weight:600; color:var(--ink); text-align:right; line-height:1.25; }
+.kl-conf .cf-when small { display:block; font-weight:400; font-size:12px; color:var(--mut); }
+.kl-conf .cf-row.cf-past .cf-nm a, .kl-conf .cf-row.cf-past .cf-nm b, .kl-conf .cf-row.cf-past .cf-when, .kl-conf .cf-row.cf-past .cf-when small { color:#a3a8b8 !important; font-weight:500; }
+.kl-conf .cf-row.cf-past .cf-rank { opacity:.5; }
+@media (max-width: 1000px) { .kl-conf .cf-list { columns:2; } }
+@media (max-width: 640px) { .kl-conf .cf-list { columns:1; padding:2px 14px; } }
 </style>
 
 <script>
@@ -735,10 +718,10 @@
       var days = Math.round((next - today) / 864e5);
       cell.innerHTML = '<span' + (days <= 30 ? ' class="cf-soon"' : '') + '>' + fmt(next) + '</span><small>' + (days === 0 ? 'today' : 'in ' + days + ' day' + (days === 1 ? '' : 's')) + '</small>';
       r.k = next.getTime(); r.next = next;
-    } else if (note) { cell.innerHTML = 'Next cycle<small>' + note + '</small>'; r.k = 7e15; }
+    } else if (note) { cell.innerHTML = note.split(' · ')[0] + '<small>' + (note.split(' · ')[1] || '') + '</small>'; r.k = 7e15; }
     else if (ds.length) {
       var last = ds.sort(function (a, b) { return b - a; })[0];
-      cell.innerHTML = 'Next: TBA<small>Last deadline ' + fmt(last) + '</small>';
+      cell.innerHTML = 'Next: TBA<small>last '  + fmt(last) + '</small>';
       tr.classList.add('cf-past'); r.k = 9e15 + (9e12 - last.getTime());
     } else { cell.innerHTML = 'TBA'; r.k = 8e15; }
     return r;
@@ -746,13 +729,15 @@
 
   var view = 'topic', filt = 'all';
   function table(list, tag) {
-    var h = '<div class="cf-wrap"><table class="cf-table"><thead><tr><th>Conference</th><th>Rank</th><th>Paper deadline</th></tr></thead><tbody>';
+    var h = '<div class="cf-list">';
     list.forEach(function (r) {
-      var tr = r.tr.cloneNode(true);
-      if (tag) tr.querySelector('td').firstChild.insertAdjacentHTML('afterend', '<span class="cf-tag" style="--c:' + T[r.t][1] + '"><i></i>' + S[r.t] + '</span>');
-      h += tr.outerHTML;
+      var td = r.tr.querySelectorAll('td'), nm = td[0].firstChild.cloneNode(true);
+      nm.setAttribute('title', td[0].querySelector('small').textContent);
+      h += '<div class="cf-row' + (r.tr.classList.contains('cf-past') ? ' cf-past' : '') + '">' +
+        '<span class="cf-nm">' + (tag ? '<i style="background:' + T[r.t][1] + '" title="' + S[r.t] + '"></i>' : '') + nm.outerHTML + '</span>' +
+        td[1].innerHTML + '<span class="cf-when">' + td[2].innerHTML + '</span></div>';
     });
-    return h + '</tbody></table></div>';
+    return h + '</div>';
   }
   function sec(title, color, list, sub, tag) {
     return '<div class="cf-sec" style="--c:' + color + '">' + (color ? '<i></i>' : '') + title + ' <span>' + list.length + '</span></div>' + (sub ? '<p class="cf-sub">' + sub + '</p>' : '') + table(list, tag);
